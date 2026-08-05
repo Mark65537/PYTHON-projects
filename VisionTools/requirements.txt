@@ -1,0 +1,4 @@
+numpy==1.19.5
+opencv-python==4.5.5.64
+pillow==8.4.0
+PyQt5==5.15.6
